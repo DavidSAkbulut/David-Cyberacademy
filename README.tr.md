@@ -1,4 +1,4 @@
-<h1 align="center">Smyrna Siber Güvenlik Akademisi</h1>
+<h1 align="center">David Siber Güvenlik Akademisi</h1>
 
 <p align="center">
   28 uygulamalı eğitim, vaka çalışmaları ve quizlerden oluşan çok dilli akademi.<br>
@@ -19,7 +19,7 @@
   &nbsp;·&nbsp; <a href="#hızlı-başlangıç">Hızlı başlangıç</a>
 </p>
 
-![Smyrna Cyber Academy ana sayfası](docs/screenshot-academy.png)
+![David Cyber Academy ana sayfası](docs/screenshot-academy.png)
 
 ## Hızlı başlangıç
 

@@ -1,4 +1,4 @@
-/* İz Sür · Outlook-style phishing case training for Smyrna Cyber Academy. */
+/* İz Sür · Outlook-style phishing case training for David Cyber Academy. */
 (function () {
   "use strict";
   var data = window.APP_DATA;
@@ -90,7 +90,7 @@
     body.innerHTML =
       '<div class="outlook-shell">' +
         '<div class="outlook-topbar"><span class="outlook-wordmark">Outlook</span><span class="outlook-search">' + esc(lang() === "tr" ? "Ara" : "Search") + '</span><span class="outlook-account">' + esc(name) + '</span></div>' +
-        '<div class="outlook-commandbar"><span>' + esc(lang() === "tr" ? "İleti" : "Message") + '</span><span>' + esc(lang() === "tr" ? "Arşivle" : "Archive") + '</span><span>' + esc(lang() === "tr" ? "Sil" : "Delete") + '</span><span>' + esc(lang() === "tr" ? "Yenile" : "Refresh") + '</span><span class="outlook-label">Smyrna Cyber · ' + esc(lang() === "tr" ? "Eğitim simülasyonu" : "Training simulation") + '</span></div>' +
+        '<div class="outlook-commandbar"><span>' + esc(lang() === "tr" ? "İleti" : "Message") + '</span><span>' + esc(lang() === "tr" ? "Arşivle" : "Archive") + '</span><span>' + esc(lang() === "tr" ? "Sil" : "Delete") + '</span><span>' + esc(lang() === "tr" ? "Yenile" : "Refresh") + '</span><span class="outlook-label">David Cyber · ' + esc(lang() === "tr" ? "Eğitim simülasyonu" : "Training simulation") + '</span></div>' +
         '<div class="outlook-layout">' +
           '<nav class="outlook-folders" aria-label="' + esc(lang() === "tr" ? "Posta klasörleri" : "Mail folders") + '"><div class="outlook-new">＋ ' + esc(lang() === "tr" ? "Yeni ileti" : "New mail") + '</div><div class="outlook-folder is-current">▣ ' + esc(lang() === "tr" ? "Gelen Kutusu" : "Inbox") + '<b>1</b></div><div class="outlook-folder">☆ ' + esc(lang() === "tr" ? "Önemli" : "Important") + '</div><div class="outlook-folder">◷ ' + esc(lang() === "tr" ? "Taslaklar" : "Drafts") + '</div><div class="outlook-folder">↗ ' + esc(lang() === "tr" ? "Gönderilmiş Öğeler" : "Sent Items") + '</div><div class="outlook-folder">▱ ' + esc(lang() === "tr" ? "Silinmiş Öğeler" : "Deleted Items") + '</div></nav>' +
           '<section class="outlook-message-list"><div class="outlook-list-head">' + esc(lang() === "tr" ? "Odaklanmış" : "Focused") + ' <span>' + esc(lang() === "tr" ? "Diğer" : "Other") + '</span></div><div class="outlook-message is-selected"><b>' + esc(c.from) + '</b><span>' + esc(c.subject) + '</span><small>' + esc(lang() === "tr" ? "Şimdi" : "Now") + '</small></div><div class="outlook-message"><b>' + esc(lang() === "tr" ? "Güvenlik ekibi" : "Security team") + '</b><span>' + esc(lang() === "tr" ? "Haftalık güvenlik özeti" : "Weekly security digest") + '</span><small>' + esc(lang() === "tr" ? "Dün" : "Yesterday") + '</small></div></section>' +

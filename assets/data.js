@@ -5,7 +5,7 @@
 
 const UI = {
   tr: {
-    brandName: "Smyrna Cyber",
+    brandName: "David Cyber",
     brandSub: "Academy",
     heroEyebrow: "Farkındalık programı",
     heroTitle1: "İnsan, siber savunmanın",
@@ -52,7 +52,7 @@ const UI = {
     metaDescription: "Siber güvenlik farkındalığı eğitim platformu: 30 eğitim, quizler, rozetler ve isim bazlı ilerleme. Yedi dilde, açık ve koyu tema.",
     badgeLocked: "kilitli",
     langLabel: "Dil",
-    orgName: "Smyrna Cyber Academy",
+    orgName: "David Cyber Academy",
     certTitle: "Başarı Sertifikası",
     certReady: "Tüm eğitimleri bitirdiniz ve quizleri başarıyla tamamladınız. Sertifikanızı açabilirsiniz.",
     certSub: "Siber Güvenlik Farkındlığı Eğitim Programı",
@@ -135,7 +135,7 @@ const UI = {
     badgeUnlockedTitle: "Rozet kazanıldı"
   },
   en: {
-    brandName: "Smyrna Cyber",
+    brandName: "David Cyber",
     brandSub: "Academy",
     heroEyebrow: "Awareness programme",
     heroTitle1: "People are the strongest",
@@ -182,7 +182,7 @@ const UI = {
     metaDescription: "Cybersecurity awareness training platform: 30 trainings, quizzes, badges and name-based progress. Available in seven languages, light and dark themes.",
     badgeLocked: "locked",
     langLabel: "Language",
-    orgName: "Smyrna Cyber Academy",
+    orgName: "David Cyber Academy",
     certTitle: "Certificate of Completion",
     certReady: "You completed every training and passed every quiz. Your certificate is ready.",
     certSub: "Cyber Security Awareness Training Program",

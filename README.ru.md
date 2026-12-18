@@ -1,4 +1,4 @@
-<h1 align="center">Академия кибербезопасности Smyrna</h1>
+<h1 align="center">Академия кибербезопасности David</h1>
 
 <p align="center">
   Многоязычная академия: 28 уроков, разборы ситуаций и тесты.<br>
@@ -19,7 +19,7 @@
   &nbsp;·&nbsp; <a href="#быстрый-старт">Быстрый старт</a>
 </p>
 
-![Главная страница академии Smyrna](docs/screenshot-academy.png)
+![Главная страница академии David](docs/screenshot-academy.png)
 
 ## Быстрый старт
 

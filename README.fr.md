@@ -1,4 +1,4 @@
-<h1 align="center">Académie de sensibilisation cyber Smyrna</h1>
+<h1 align="center">Académie de sensibilisation cyber David</h1>
 
 <p align="center">
   Une académie multilingue avec 28 leçons, études de cas et quiz.<br>
@@ -19,7 +19,7 @@
   &nbsp;·&nbsp; <a href="#démarrage-rapide">Démarrage rapide</a>
 </p>
 
-![Page d’accueil de Smyrna Cyber Academy](docs/screenshot-academy.png)
+![Page d’accueil de David Cyber Academy](docs/screenshot-academy.png)
 
 ## Démarrage rapide
 

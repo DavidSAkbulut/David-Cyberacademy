@@ -1,4 +1,4 @@
-<h1 align="center">أكاديمية Smyrna للتوعية بالأمن السيبراني</h1>
+<h1 align="center">أكاديمية David للتوعية بالأمن السيبراني</h1>
 
 <p align="center">
   أكاديمية متعددة اللغات تضم 28 درساً ودراسات حالة واختبارات.<br>
@@ -19,7 +19,7 @@
   &nbsp;·&nbsp; <a href="#البدء-السريع">البدء السريع</a>
 </p>
 
-![الصفحة الرئيسية لأكاديمية Smyrna](docs/screenshot-academy.png)
+![الصفحة الرئيسية لأكاديمية David](docs/screenshot-academy.png)
 
 ## البدء السريع
 

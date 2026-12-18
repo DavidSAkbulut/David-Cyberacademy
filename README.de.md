@@ -1,4 +1,4 @@
-<h1 align="center">Smyrna Cyber-Awareness-Akademie</h1>
+<h1 align="center">David Cyber-Awareness-Akademie</h1>
 
 <p align="center">
   Mehrsprachige Akademie mit 28 Lektionen, Fallstudien und Quizfragen.<br>
@@ -19,7 +19,7 @@
   &nbsp;·&nbsp; <a href="#schnellstart">Schnellstart</a>
 </p>
 
-![Startseite der Smyrna Cyber Academy](docs/screenshot-academy.png)
+![Startseite der David Cyber Academy](docs/screenshot-academy.png)
 
 ## Schnellstart
 

@@ -1,4 +1,4 @@
-<h1 align="center">Academia Smyrna de concienciación en ciberseguridad</h1>
+<h1 align="center">Academia David de concienciación en ciberseguridad</h1>
 
 <p align="center">
   Academia multilingüe con 28 lecciones, casos de estudio y cuestionarios.<br>
@@ -19,7 +19,7 @@
   &nbsp;·&nbsp; <a href="#inicio-rápido">Inicio rápido</a>
 </p>
 
-![Página principal de Smyrna Cyber Academy](docs/screenshot-academy.png)
+![Página principal de David Cyber Academy](docs/screenshot-academy.png)
 
 ## Inicio rápido
 

@@ -1,4 +1,4 @@
-<h1 align="center">Smyrna Cyber Academy</h1>
+<h1 align="center">David Cyber Academy</h1>
 
 <p align="center">
   A multilingual cybersecurity awareness academy with 28 practical lessons, case studies and quizzes.<br>
@@ -19,9 +19,9 @@
   &nbsp;·&nbsp; <a href="#quick-start">Quick start</a>
 </p>
 
-![Smyrna Cyber Academy homepage showing the language selector and training introduction](docs/screenshot-academy.png)
+![David Cyber Academy homepage showing the language selector and training introduction](docs/screenshot-academy.png)
 
-Smyrna Cyber Academy is a static, browser-based learning app. It teaches practical cybersecurity habits through short lessons, separate quizzes and realistic case studies. No account or server is required. Learning progress is saved in your browser's local storage.
+David Cyber Academy is a static, browser-based learning app. It teaches practical cybersecurity habits through short lessons, separate quizzes and realistic case studies. No account or server is required. Learning progress is saved in your browser's local storage.
 
 The interface and all 28 trainings are available in **Turkish, English, German, French, Spanish, Arabic and Russian**. Case study explanations teach safe decisions without revealing quiz answers.
 
