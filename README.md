@@ -6,15 +6,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/smyrna-pergamum/smyrna-cyber-awareness-academy/releases/latest"><img src="https://img.shields.io/github/v/release/smyrna-pergamum/smyrna-cyber-awareness-academy?color=4f7ce8&label=release" alt="Latest release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/smyrna-pergamum/smyrna-cyber-awareness-academy?color=4f7ce8" alt="License: MIT"></a>
+  <a href="https://github.com/DavidSAkbulut/David-Cyberacademy/releases/latest"><img src="https://img.shields.io/github/v/release/DavidSAkbulut/David-Cyberacademy?color=4f7ce8&label=release" alt="Latest release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/DavidSAkbulut/David-Cyberacademy?color=4f7ce8" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/runs%20in-Chrome%20%7C%20Edge%20%7C%20Firefox-1b2130" alt="Runs in Chrome, Edge and Firefox">
   <img src="https://img.shields.io/badge/works-offline-1b2130" alt="Works offline">
 </p>
 
 <p align="center">
-  <a href="https://smyrna-pergamum.github.io/smyrna-cyber-awareness-academy/"><b>▶ Try it online</b></a>
-  &nbsp;·&nbsp; <a href="https://github.com/smyrna-pergamum/smyrna-cyber-awareness-academy/releases/latest"><b>⬇ Latest release</b></a>
+  <a href="https://david-cyberacademy.pages.dev/"><b>▶ Try it online</b></a>
+  &nbsp;·&nbsp; <a href="https://github.com/DavidSAkbulut/David-Cyberacademy/releases/latest"><b>⬇ Latest release</b></a>
   &nbsp;·&nbsp; <a href="#features">Features</a>
   &nbsp;·&nbsp; <a href="#quick-start">Quick start</a>
 </p>
@@ -37,8 +37,8 @@ The interface and all 28 trainings are available in **Turkish, English, German, 
 
 ## Quick start
 
-1. **Online:** open the [live academy](https://smyrna-pergamum.github.io/smyrna-cyber-awareness-academy/).
-2. **Offline:** [download the source ZIP](https://github.com/smyrna-pergamum/smyrna-cyber-awareness-academy/archive/refs/heads/main.zip), extract it and open `index.html` in Chrome, Edge or Firefox.
+1. **Online:** open the [live academy](https://david-cyberacademy.pages.dev/).
+2. **Offline:** [download the source ZIP](https://github.com/DavidSAkbulut/David-Cyberacademy/archive/refs/heads/main.zip), extract it and open `index.html` in Chrome, Edge or Firefox.
 3. Choose a language, create a profile or continue as a guest, then open a training.
 4. Read the lesson and case study, complete its quiz, and follow your progress in the app.
 
@@ -58,7 +58,7 @@ The core app works offline because its HTML, JavaScript, translations and styles
 
 ## Release and license
 
-The current release is [v1.0.0](https://github.com/smyrna-pergamum/smyrna-cyber-awareness-academy/releases/tag/v1.0.0). See the [release history](CHANGELOG.md).
+The current release is [v1.0.0](https://github.com/DavidSAkbulut/David-Cyberacademy/releases/tag/v1.0.0). See the [release history](CHANGELOG.md).
 
 This project is licensed under the [MIT License](LICENSE).
 

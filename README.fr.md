@@ -6,15 +6,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/smyrna-pergamum/smyrna-cyber-awareness-academy/releases/latest"><img src="https://img.shields.io/github/v/release/smyrna-pergamum/smyrna-cyber-awareness-academy?color=4f7ce8&label=release" alt="Dernière version"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/smyrna-pergamum/smyrna-cyber-awareness-academy?color=4f7ce8" alt="Licence MIT"></a>
+  <a href="https://github.com/DavidSAkbulut/David-Cyberacademy/releases/latest"><img src="https://img.shields.io/github/v/release/DavidSAkbulut/David-Cyberacademy?color=4f7ce8&label=release" alt="Dernière version"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/DavidSAkbulut/David-Cyberacademy?color=4f7ce8" alt="Licence MIT"></a>
   <img src="https://img.shields.io/badge/runs%20in-Chrome%20%7C%20Edge%20%7C%20Firefox-1b2130" alt="Chrome, Edge et Firefox">
   <img src="https://img.shields.io/badge/works-offline-1b2130" alt="Fonctionne hors ligne">
 </p>
 
 <p align="center">
-  <a href="https://smyrna-pergamum.github.io/smyrna-cyber-awareness-academy/"><b>▶ Essayer en ligne</b></a>
-  &nbsp;·&nbsp; <a href="https://github.com/smyrna-pergamum/smyrna-cyber-awareness-academy/releases/latest"><b>⬇ Dernière version</b></a>
+  <a href="https://david-cyberacademy.pages.dev/"><b>▶ Essayer en ligne</b></a>
+  &nbsp;·&nbsp; <a href="https://github.com/DavidSAkbulut/David-Cyberacademy/releases/latest"><b>⬇ Dernière version</b></a>
   &nbsp;·&nbsp; <a href="#fonctionnalités">Fonctionnalités</a>
   &nbsp;·&nbsp; <a href="#démarrage-rapide">Démarrage rapide</a>
 </p>
@@ -23,8 +23,8 @@
 
 ## Démarrage rapide
 
-1. **En ligne :** ouvrez l’[académie en direct](https://smyrna-pergamum.github.io/smyrna-cyber-awareness-academy/).
-2. **Hors ligne :** [téléchargez le ZIP source](https://github.com/smyrna-pergamum/smyrna-cyber-awareness-academy/archive/refs/heads/main.zip), extrayez-le et ouvrez `index.html`.
+1. **En ligne :** ouvrez l’[académie en direct](https://david-cyberacademy.pages.dev/).
+2. **Hors ligne :** [téléchargez le ZIP source](https://github.com/DavidSAkbulut/David-Cyberacademy/archive/refs/heads/main.zip), extrayez-le et ouvrez `index.html`.
 3. Choisissez une langue, créez un profil ou continuez en invité. Lisez le cours et l’étude de cas, puis terminez le quiz.
 
 L’application fonctionne hors ligne. En ligne, la police Inter vient de Google Fonts ; hors ligne, les polices système prennent le relais. La progression reste dans le navigateur.
@@ -39,5 +39,5 @@ L’application fonctionne hors ligne. En ligne, la police Inter vient de Google
 
 ## Version et licence
 
-[Version v1.0.0](https://github.com/smyrna-pergamum/smyrna-cyber-awareness-academy/releases/tag/v1.0.0) · [Historique des versions](CHANGELOG.md) · [Licence MIT](LICENSE)
+[Version v1.0.0](https://github.com/DavidSAkbulut/David-Cyberacademy/releases/tag/v1.0.0) · [Historique des versions](CHANGELOG.md) · [Licence MIT](LICENSE)
 
