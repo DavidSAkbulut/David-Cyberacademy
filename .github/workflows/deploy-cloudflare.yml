@@ -24,7 +24,7 @@ jobs:
       - name: Collect site files
         run: |
           mkdir -p dist
-          cp -r index.html assets dist/
+          cp -r index.html assets robots.txt sitemap.xml 1caf242c4dce6d8c6c4ed5db0a2515c3.txt dist/
 
       - name: Deploy
         uses: cloudflare/wrangler-action@v3
